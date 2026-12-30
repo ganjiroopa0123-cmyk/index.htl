@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24143f">
+<title>Princess Harshitha — The Kingdom of Amethystia</title>
+<style>
+:root{--ink:#2b1747;--plum:#4a2868;--lav:#c7a8f4;--pink:#ffd4e8;--gold:#f7d98b;--cream:#fff8f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(145deg,#1d1235,#43215c 48%,#9b6eae);min-height:100vh}
+button{font:inherit;cursor:pointer}.stars{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.star{position:absolute;color:#fff6c9;animation:twinkle 2.6s infinite alternate;opacity:.7}@keyframes twinkle{to{opacity:.15;transform:scale(.6)}}@keyframes float{50%{transform:translateY(-13px) rotate(3deg)}}@keyframes glow{50%{filter:drop-shadow(0 0 18px #ffe1f4)}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+header,.wrap,footer{position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,4vw,48px);color:#fff;border-bottom:1px solid #ffffff2b;gap:12px}.brand{letter-spacing:.14em;font-size:.8rem}.top button,.pill{border:1px solid #f4d8ff80;background:#ffffff16;color:#fff;border-radius:999px;padding:10px 15px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:42px 18px;color:#fff;overflow:hidden}.hero-inner{max-width:900px;animation:rise 1s ease}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#ffe5a6;font:600 .72rem Arial}.hero h1{font-size:clamp(3rem,9vw,7.5rem);line-height:.95;margin:20px 0 12px;text-shadow:0 7px 28px #10051e}.hero h1 span{display:block;color:#fbd5ec;font-style:italic}.hero p{font-size:clamp(1rem,2.5vw,1.3rem);line-height:1.7;color:#f9eafa}.castle{font-size:clamp(6rem,18vw,12rem);filter:drop-shadow(0 0 28px #e9c5ff);animation:float 4s ease-in-out infinite;margin:5px}.cta{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(100deg,#f8d4e9,#f7dc9c);color:#432454;font-weight:bold;box-shadow:0 8px 25px #130b2870;margin:10px}.wrap{max-width:1120px;margin:auto;padding:22px 18px 70px}.panel{background:linear-gradient(145deg,#fff9f6f5,#f7e8fff2);border:1px solid #fff;border-radius:28px;padding:clamp(20px,4vw,42px);box-shadow:0 20px 70px #12092255;margin:24px 0}.panel h2{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 12px;color:#542d70}.muted{color:#775f83;line-height:1.75}.layout{display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:start}.side{position:sticky;top:14px;max-height:78vh;overflow:auto;background:#fff0;border:1px solid #ffffff30;border-radius:20px;padding:12px}.chapter{display:flex;gap:10px;align-items:center;width:100%;text-align:left;margin:4px 0;padding:10px;border:0;border-radius:12px;color:#fff;background:#ffffff12;font-size:.9rem}.chapter span{font:700 .7rem Arial;color:#ffe3a4}.chapter.active,.chapter:hover{background:#f6d9ee;color:#4b2864}.chapter.active span,.chapter:hover span{color:#4b2864}.story{min-height:430px;display:flex;flex-direction:column;justify-content:space-between}.scene{font-size:clamp(4rem,12vw,8rem);text-align:center;animation:float 4s infinite ease-in-out;filter:drop-shadow(0 5px 20px #caa4df)}.story h2{text-align:center}.story p{font-size:1.12rem;line-height:1.9;text-align:center;max-width:680px;margin:12px auto}.navrow{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}.soft{border:1px solid #cba9df;background:#fff8;color:#542d70;border-radius:999px;padding:11px 18px}.progress{height:7px;background:#eadcf2;border-radius:9px;overflow:hidden;margin:18px 0}.progress div{height:100%;background:linear-gradient(90deg,#b18bdf,#f0aeca);width:3%;transition:width .3s}
+.outfits{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}.outfit{border:1px solid #dec8e8;background:#fff;border-radius:18px;padding:14px;text-align:center;color:#543268;transition:.2s}.outfit:hover,.outfit.selected{transform:translateY(-4px);box-shadow:0 9px 22px #9b6eae35;border:2px solid #b58bda}.dress{font-size:3.3rem;display:block}.avatar{width:180px;height:210px;margin:18px auto;border-radius:48% 48% 38% 38%;background:linear-gradient(145deg,#f8d4e9,#c5a4ee);display:grid;place-items:center;font-size:7rem;box-shadow:inset -12px -12px 25px #6e459033,0 12px 30px #a17acb55;animation:glow 3s infinite}.cakearea{position:relative;text-align:center;padding:20px}.cake{font-size:8rem;display:inline-block;user-select:none;touch-action:none;transition:.2s}.knife{font-size:2.6rem;border:0;border-radius:18px;background:#f8e6f5;padding:12px;touch-action:none}.cutline{height:8px;width:0;background:#fff;box-shadow:0 0 15px #fff;position:absolute;top:54%;left:50%;transform:translateX(-50%);border-radius:8px;transition:width .5s}.cake.cut{transform:rotate(-7deg) scale(.94)}.gift{font-size:6rem;display:block;text-align:center;animation:float 3s infinite}.quiz button{display:block;width:100%;text-align:left;margin:9px 0;padding:13px 16px;border:1px solid #d9c3e8;border-radius:14px;background:white;color:#4a2868}.certificate{text-align:center;border:5px double #c69bdf;padding:28px;background:#fffaf4}.certificate .seal{font-size:3rem}.letter{background:#fff;border-left:5px solid #d4a9e7;padding:22px;line-height:1.9;border-radius:12px}.hidden{display:none!important}.footer{text-align:center;color:#f7e9ff;padding:28px 15px}.small{font: .78rem Arial;color:#806b8d}.spark{position:fixed;pointer-events:none;z-index:5;animation:rise 1s forwards;font-size:22px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.side{position:relative;top:auto;max-height:220px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.chapter{font-size:.78rem}.story{min-height:400px}.hero{min-height:88vh}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<header class="top"><div class="brand">✦ AMETHYSTIA ROYAL ARCHIVES ✦</div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button onclick="speakChapter()">🔊 Story voice</button><button onclick="toggleSound()" id="soundBtn">♫ Sound: off</button></div></header>
+<section class="hero" id="welcome">
+ <div class="hero-inner">
+  <div class="eyebrow">A royal birthday fairytale</div>
+  <div class="castle">🏰</div>
+  <h1>Princess <span>Harshitha</span></h1>
+  <p>Her Royal Highness is cordially invited to the Kingdom of Amethystia —<br>where the skies are lavender and every star is celebrating you.</p>
+  <p style="color:#ffe6a8">December 31 · The 17th Royal Birthday</p>
+  <button class="cta" onclick="openKingdom()">✧ Enter the enchanted kingdom ✧</button>
+  <div class="small" style="color:#f5e7ff">A birthday surprise created with care by Ganji Rajeshwari</div>
+ </div>
+</section>
+<main class="wrap hidden" id="kingdom">
+ <section class="panel" style="text-align:center">
+  <div class="eyebrow" style="color:#9b70b9">A message from the royal court</div>
+  <h2>Welcome, Your Royal Highness 👑</h2>
+  <p class="muted">Princess Harshitha, your birthday adventure has 36 chapters, a royal wardrobe, a magical cake ceremony, little surprises and a letter made just for you.</p>
+  <button class="cta" onclick="go(0)">Begin the story ✨</button>
+ </section>
+ <div class="layout">
+  <nav class="side" id="chapters">CHAPTERS</nav>
+  <section class="panel story" id="storyPanel">
+   <div><div class="eyebrow" style="text-align:center;color:#9b70b9" id="chapterNo">CHAPTER 01</div><div class="scene" id="scene">💌</div><h2 id="storyTitle">The Invitation</h2><p id="storyText"></p><div class="progress"><div id="progressBar"></div></div></div>
+   <div class="navrow"><button class="soft" onclick="prev()">← Previous</button><button class="cta" onclick="next()">Next chapter →</button></div>
+  </section>
+ </div>
+ <section class="panel" id="wardrobe">
+  <div class="eyebrow" style="color:#9b70b9">The royal wardrobe</div><h2>Choose your birthday look 👗</h2>
+  <p class="muted">Ten looks are waiting in the royal wardrobe. Pick the one you would wear to your birthday ball.</p>
+  <div class="avatar" id="princessAvatar">👸🏻</div><p id="lookName" style="text-align:center;font-weight:bold">The Lavender Dream</p>
+  <div class="outfits" id="outfits"></div>
+  <h3>Complete the royal look</h3>
+  <div class="outfits" id="accessories"></div>
+  <p class="muted" id="lookResult" style="text-align:center">Your royal look will appear here.</p>
+ </section>
+ <section class="panel">
+  <div class="eyebrow" style="color:#9b70b9">The birthday ceremony</div><h2>The Magical Cake of Amethystia 🎂</h2>
+  <p class="muted">Seventeen candles for seventeen years of becoming wonderfully you. Tap the candles to blow them out, then drag the royal knife across the cake to cut your first slice.</p>
+  <div class="cakearea"><div id="candleText">✨ Make a birthday wish, then blow out the candles ✨</div><div class="cake" id="cake">🎂</div><div class="cutline" id="cutline"></div><button class="cta" onclick="blowCandles()">🕯️ Blow out the candles</button><br><button class="knife" id="knife" draggable="true" aria-label="Drag the virtual knife over the cake">🔪</button><p class="small">Touch-friendly: tap the knife, then tap the cake to make the cut.</p><div id="cakeMessage" class="hidden"><h3>🎉 The royal secret inside!</h3><p>May your 17th year be filled with laughter, courage, kindness, new adventures and beautiful surprises. Happy Birthday, Princess!</p></div></div>
+ </section>
+ <section class="panel">
+  <div class="eyebrow" style="color:#9b70b9">A royal little challenge</div><h2>The Princess's Quiz 🧩</h2><p class="muted">Answer these just-for-fun questions to earn the Star of Amethystia.</p>
+  <div class="quiz" id="quiz"><h3 id="question">What is the princess's royal name?</h3><div id="answers"></div><p id="quizFeedback" aria-live="polite"></p><button class="soft" onclick="nextQuestion()">Next question →</button></div>
+ </section>
+ <section class="panel">
+  <div class="eyebrow" style="color:#9b70b9">The hidden chamber</div><h2>Unlock the Secret Room 🔐</h2><p class="muted">A tiny door asks a riddle. What grows when it is shared, makes hard days softer and needs no crown?</p>
+  <input id="riddleAnswer" placeholder="Your answer..." style="padding:13px;border:1px solid #cdb2df;border-radius:12px;width:min(100%,360px);font:inherit">
+  <button class="cta" onclick="unlock()">Unlock the door</button><p id="riddleFeedback"></p>
+  <div id="secret" class="hidden"><span class="gift">💌</span><h3>The secret message</h3><p class="muted">The best friendships are not measured only in years. Four months can hold countless laughs, long conversations, silly arguments and the beginning of something meaningful. Keep being your funny, clever, caring and mischievous self.</p></div>
+ </section>
+ <section class="panel">
+  <div class="eyebrow" style="color:#9b70b9">A royal decree</div><h2>The Friendship Certificate 📜</h2>
+  <div class="certificate"><div class="seal">👑</div><h2>Certificate of Royal Friendship</h2><p>This honour is presented to</p><h1 style="color:#8c5cab">Princess Parvathi Harshitha</h1><p>For outstanding achievements in laughter, cleverness, mischief, caring and legendary royal debates.</p><p>Presented by <b>Ganji Rajeshwari</b></p><p>In celebration of a friendship that began four months ago and is already worth celebrating.</p><div style="font-size:2rem">✦ ❀ ✦</div><button class="soft" onclick="window.print()">Print / Save certificate</button></div>
+ </section>
+ <section class="panel">
+  <div class="eyebrow" style="color:#9b70b9">A letter from your friend</div><h2>For Princess Harshitha 💗</h2>
+  <div class="letter"><p>Dear Harshitha,</p><p>Happy 17th Birthday! 💜</p><p>It has only been four months since our friendship began, but somehow we have already managed to fit in so many conversations, jokes and arguments. We both know that our friendship comes with a little extra drama — and honestly, that is part of what makes it fun.</p><p>You are funny, intelligent, mischievous and, most importantly, caring. I hope you never lose the parts of yourself that make you so wonderfully you.</p><p>May this new year bring you happiness, confidence, good health, wonderful opportunities and memories that make you smile long after they happen. Keep shining, keep laughing and keep being the princess of your own story.</p><p>With lots of birthday wishes,<br><b>Ganji Rajeshwari</b></p></div>
+ </section>
+ <section class="panel" style="text-align:center">
+  <div class="eyebrow" style="color:#9b70b9">The grand finale</div><div class="scene">🎆</div><h2>And the story continues...</h2><p class="muted">The castle lights glow, the stars dance and the kingdom celebrates its princess. This is not the end of the fairytale — it is the beginning of another beautiful chapter.</p><p class="small">Optional: add an audio file you are allowed to use for a personal birthday soundtrack.</p><input id="musicFile" type="file" accept="audio/*" onchange="loadMusic(event)" style="max-width:100%"><audio id="personalMusic" controls class="hidden" style="width:100%;margin:12px 0"></audio><h1 style="color:#9a6abd">Happy 17th Birthday,<br>Princess Harshitha! 👑</h1><p class="muted">With love and friendship, from Ganji Rajeshwari.</p><button class="cta" onclick="confetti()">Celebrate again! ✨</button>
+ </section>
+</main>
+<footer class="footer">✦ Made for Princess Harshitha · Kingdom of Amethystia ✦<br><span class="small" style="color:#ead9f4">A little kingdom, created by Ganji Rajeshwari.</span></footer>
+<script>
+const chapters = [{title:'The Invitation', body:'A sealed lavender envelope arrives at your door. Its wax seal bears a tiny crown. The royal invitation says: “Princess Harshitha, your kingdom is waiting.”'},
+{title:'Beyond the Clouds', body:'Follow the moonlit path through clouds of cotton candy, floating stars and sparkling butterflies. Far away, a castle begins to glow.'},
+{title:'The Kingdom of Amethystia', body:'Welcome to Amethystia, the Kingdom of Lavender Skies — a place where kindness is treasured, laughter echoes through the halls and every birthday is legendary.'},
+{title:'The Royal Gates', body:'The enormous gates open with a gentle chime. Two friendly swans bow, the lanterns sparkle and a trail of rose petals leads inside.'},
+{title:'A Royal Welcome', body:'The royal herald announces: “Make way for Her Royal Highness, Princess Harshitha!” The whole kingdom cheers.'},
+{title:'The King and Queen', body:'The King and Queen welcome their beloved daughter to the grand hall. “Today,” they say, “the kingdom celebrates the wonderful person you are.”'},
+{title:"The Princess's Portrait", body:'A magical portrait appears: a bright, playful princess with a crown, a sparkling gown and a smile that makes the whole palace feel warmer.'},
+{title:'The Castle Tour', body:'Explore the crystal staircase, the rose garden, the music room, the moon balcony and the library where every story has a little sparkle.'},
+{title:'The Talking Swan', body:'A very formal swan offers to guide you. It immediately forgets the route, pretends it was a joke and asks for a royal biscuit.'},
+{title:'The Garden of Giggles', body:'The flowers giggle when the breeze passes. Butterflies make tiny heart shapes in the air. Even the royal fountains seem to be laughing.'},
+{title:'The Friendship Chronicle', body:'Four months ago, a new friendship began. It may be a young story, but it has already collected plenty of laughter, conversations and unforgettable little moments.'},
+{title:'The Great Royal Debate', body:'A royal debate begins. Both friends present extremely convincing arguments. The royal judge declares a tie and orders a snack break.'},
+{title:"The Princess's Caring Heart", body:"Behind all the jokes and mischief is a caring heart. The kingdom's people know they can count on their princess."},
+{title:'The Crown of Cleverness', body:'The royal scholars award Harshitha the Crown of Cleverness. She accepts it calmly, then wins the next three arguments.'},
+{title:'The Mischief Medal', body:'For excellent mischief, quick thinking and perfectly timed jokes, the princess receives a medal shaped like a laughing star.'},
+{title:'The Royal Court Report', body:'Official report: Queen of Arguments, Chief of Mischief, Keeper of Funny Jokes and Most Likely to Win the Last Word.'},
+{title:'The Royal Awards', body:"The court presents the titles: World's Most Mischievous Princess, Queen of Making Everyone Laugh and Champion of Clever Comebacks."},
+{title:'The Secret Library', body:'A hidden book opens only when the princess taps its silver star. Inside is a message: “The best magic is making ordinary days brighter.”'},
+{title:'The Riddle Door', body:'A little door asks: “What grows when it is shared, makes hard days softer and needs no crown?” Think of your answer, then open the door.'},
+{title:'A Room of Wishes', body:'Inside, hundreds of tiny lights float like wishes. Each one carries a hope for a joyful year filled with discovery, courage and laughter.'},
+{title:'The Royal Wardrobe', body:'Ten royal looks are waiting. Choose a gown, then imagine the grand ballroom lighting up as the princess makes her entrance.'},
+{title:'The Tiara Atelier', body:'Try on a crown, sparkling earrings and a necklace fit for a royal celebration. Your chosen look will be remembered for the birthday ball.'},
+{title:'The Grand Ballroom', body:'Crystal chandeliers glow above the dance floor. Lavender ribbons drift from the ceiling and the orchestra begins a dreamy celebration tune.'},
+{title:'The Birthday Countdown', body:'The kingdom counts down together. Every number glitters in the air until the final moment arrives: it is time to celebrate Princess Harshitha!'},
+{title:'The Magical Cake Appears', body:'A magnificent birthday cake arrives, decorated with lavender frosting, pink stars and a tiny castle. Seventeen candles shimmer on top.'},
+{title:'Make a Birthday Wish', body:'Take a quiet moment to make a wish. When you are ready, tap the candles to blow them out and let the stars carry your wish into the night.'},
+{title:'The Royal Cake Cutting', body:'The royal cake knife is ready. Drag it across the cake to make the first magical slice. A hidden birthday message is waiting inside.'},
+{title:'The Gift of Surprise', body:'A mystery gift box appears. Open it to reveal a little keepsake from the Kingdom of Amethystia.'},
+{title:'The Friendship Certificate', body:'By royal decree, this certificate celebrates a friendship built on jokes, care, conversations, occasional arguments and choosing to stay kind.'},
+{title:'A Message from the Queen', body:'“My dear princess, may you always remember that your kindness is one of your brightest jewels. Keep learning, laughing and being wonderfully yourself.”'},
+{title:'A Message from the King', body:'“May your path be full of good surprises, brave beginnings and people who cheer for you. Your kingdom believes in you.”'},
+{title:'The Royal Promise', body:'May the coming year bring new memories, meaningful achievements, peaceful days and a thousand reasons to smile.'},
+{title:'The Final Waltz', body:'The princess takes her place beneath the stars. The kingdom dances, the fountains sparkle and the night becomes a memory to treasure.'},
+{title:'A Sky Full of Fireworks', body:'Lavender, rose-pink and silver fireworks bloom above the castle. The whole kingdom calls out: “Happy Birthday, Princess Harshitha!”'},
+{title:'The Letter from Rajeshwari', body:'A little letter waits at the end of the story. It was made with care by Ganji Rajeshwari, to celebrate a friend who made these four months brighter.'},
+{title:'Happily, the Story Continues', body:'This is not the end of the fairytale. It is the first chapter of another year — with more laughter, more conversations and many more stories still to write.'}];
+const icons = ["💌","☁️","🏰","🚪","👑","🤴🏻","👸🏻","🪞","🦢","🌷","📖","⚖️","💗","📚","✨","📜","🏅","📚","🚪","🌠","👗","💎","🪩","⏳","🎂","🕯️","🔪","🎁","📜","💌","💌","🌟","💃🏻","🎆","💗","🌈"];
+let current=0,knifeArmed=false,cut=false,blown=false;
+function openKingdom(){document.getElementById('welcome').classList.add('hidden');document.getElementById('kingdom').classList.remove('hidden');document.getElementById('kingdom').scrollIntoView({behavior:'smooth'});go(0);confetti()}
+function buildChapters(){document.getElementById('chapters').innerHTML=chapters.map((c,i)=>`<button class="chapter" data-ch="${i}" onclick="go(${i})"><span>${String(i+1).padStart(2,'0')}</span>${c.title}</button>`).join('');}
+function go(i){current=Math.max(0,Math.min(chapters.length-1,i));let c=chapters[current];document.getElementById('chapterNo').textContent='CHAPTER '+String(current+1).padStart(2,'0')+' / '+chapters.length;document.getElementById('storyTitle').textContent=c.title;document.getElementById('storyText').textContent=c.body;document.getElementById('scene').textContent=icons[current];document.getElementById('progressBar').style.width=((current+1)/chapters.length*100)+'%';document.querySelectorAll('.chapter').forEach((b,j)=>b.classList.toggle('active',j===current));}
+function next(){go(current+1)}function prev(){go(current-1)}
+function confetti(){for(let i=0;i<28;i++){let s=document.createElement('div');s.className='spark';s.textContent=['✨','💜','🌸','⭐','🎉'][i%5];s.style.left=Math.random()*95+'vw';s.style.top=(30+Math.random()*60)+'vh';document.body.appendChild(s);setTimeout(()=>s.remove(),1200)}}
+const looks=[["The Lavender Dream","💜","👸🏻"],["The Rose Princess","🌸","👸🏼"],["Ruby Royalty","❤️","👸🏻"],["Moonlight Pearl","🤍","👸🏼"],["Starlit Amethyst","💎","👸🏻"],["The Fairy Waltz","🦋","🧚🏻‍♀️"],["Golden Birthday Glow","✨","👸🏼"],["The Royal Garden","🌷","👸🏻"],["Midnight Princess","🌙","👸🏼"],["The Grand Birthday Gown","🎀","👸🏻"]];
+let selected=0,accessory='Diamond tiara';
+function buildLooks(){document.getElementById('outfits').innerHTML=looks.map((x,i)=>`<button class="outfit ${i===0?'selected':''}" onclick="chooseLook(${i})"><span class="dress">${x[1]}</span><b>${x[0]}</b></button>`).join('');document.getElementById('accessories').innerHTML=['Diamond tiara 👑','Star wand ✨','Pearl necklace 💎','Royal earrings 🌟'].map(a=>`<button class="outfit" onclick="chooseAccessory('${a}')">${a}</button>`).join('')}
+function chooseLook(i){selected=i;document.querySelectorAll('#outfits .outfit').forEach((b,j)=>b.classList.toggle('selected',i===j));document.getElementById('princessAvatar').textContent=looks[i][2];document.getElementById('lookName').textContent=looks[i][0];document.getElementById('lookResult').textContent='Princess Harshitha chose '+looks[i][0]+' with '+accessory+'. A perfect royal entrance!'}
+function chooseAccessory(a){accessory=a;document.getElementById('lookResult').textContent='Your look: '+looks[selected][0]+' with '+accessory+'. The royal ball awaits!'}
+function blowCandles(){blown=true;document.getElementById('candleText').textContent='💨 The 17 candles have gone out — wish sent to the stars!';document.getElementById('cake').textContent='🍰';confetti()}
+document.getElementById('knife').addEventListener('click',()=>{knifeArmed=true;document.getElementById('candleText').textContent='Knife ready! Now tap the cake to cut it.'});
+document.getElementById('cake').addEventListener('click',()=>{if(knifeArmed){cutCake();knifeArmed=false}});
+document.getElementById('cake').addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&knifeArmed)cutCake()});
+document.getElementById('knife').addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain','knife'));
+document.getElementById('cake').addEventListener('dragover',e=>e.preventDefault());
+document.getElementById('cake').addEventListener('drop',e=>{e.preventDefault();cutCake()});
+function cutCake(){cut=true;document.getElementById('cake').classList.add('cut');document.getElementById('cutline').style.width='150px';document.getElementById('cakeMessage').classList.remove('hidden');document.getElementById('candleText').textContent='The first royal slice is served!';confetti()}
+const questions=[["What is the princess's royal name?",["Princess Harshitha","Princess Moonbeam","Queen of Cookies"],0],["Which kingdom is celebrating today?",["Amethystia","Cloudyland","The Biscuit Empire"],0],["What is one of the princess's special qualities?",["Caring","Never laughing","Sleeping all day"],0],["How long has this friendship been growing?",["Four months","Four decades","Four days"],0]];
+let qi=0;
+function renderQuiz(){let q=questions[qi];document.getElementById('question').textContent=q[0];document.getElementById('answers').innerHTML=q[1].map((a,i)=>`<button onclick="answer(${i})">${a}</button>`).join('');document.getElementById('quizFeedback').textContent=''}
+function answer(i){document.getElementById('quizFeedback').textContent=i===questions[qi][2]?'Correct! The royal court applauds. ✨':'A royal guess! Try the next one — this quiz is all for fun.'}
+function nextQuestion(){qi=(qi+1)%questions.length;renderQuiz()}
+function unlock(){let a=document.getElementById('riddleAnswer').value.toLowerCase().trim();if(['friendship','love','kindness'].includes(a)){document.getElementById('secret').classList.remove('hidden');document.getElementById('riddleFeedback').textContent='The secret door opens! ✨';confetti()}else document.getElementById('riddleFeedback').textContent='Not quite — think of something that grows when shared.'}
+function speakChapter(){if(!('speechSynthesis' in window)){alert('Story voice is not supported in this browser.');return}window.speechSynthesis.cancel();let c=chapters[current];let u=new SpeechSynthesisUtterance(c.title+'. '+c.body);u.lang='en-IN';let vs=window.speechSynthesis.getVoices();let female=vs.find(v=>/female|zira|samantha|karen|moira|google.*english/i.test(v.name));if(female)u.voice=female;u.rate=.92;u.pitch=1.12;window.speechSynthesis.speak(u)}
+function loadMusic(e){let f=e.target.files&&e.target.files[0];if(!f)return;let a=document.getElementById('personalMusic');a.src=URL.createObjectURL(f);a.classList.remove('hidden');a.play().catch(()=>{})}
+let audioCtx=null,osc=null;
+function toggleSound(){let b=document.getElementById('soundBtn');if(!audioCtx){try{audioCtx=new (window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=523.25;g.gain.value=.025;o.connect(g);g.connect(audioCtx.destination);o.start();osc=o;b.textContent='♫ Sound: gentle tone';setTimeout(()=>{o.stop();b.textContent='♫ Sound: off'},1600)}catch(e){b.textContent='Sound unavailable'}}else{audioCtx=null;b.textContent='♫ Sound: off'}}
+for(let i=0;i<65;i++){let s=document.createElement('span');s.className='star';s.textContent=i%3?'✦':'✧';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*13)+'px';s.style.animationDelay=Math.random()*3+'s';document.getElementById('stars').appendChild(s)}
+buildChapters();buildLooks();renderQuiz();go(0);
+</script>
+</body></html>
